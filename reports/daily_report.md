@@ -1,6 +1,6 @@
 # NYC Open Parking & Camera Violations Daily Report
 
-Report Date: 2026-12-24
+Report Date: 2026-12-25
 
 ## Dashboard & Charts
 
